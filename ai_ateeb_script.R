@@ -1,5 +1,6 @@
 ####
 
+### 1. Defining the task 
 
 ## Downloading packages
 
@@ -18,6 +19,8 @@ summary(mnist)
 
 str(mnist)
 
+### 2. Summary of data and creating groups 
+
 # Creating x and y groups 
 
 x_train <- mnist$train$x
@@ -25,6 +28,8 @@ x_test <- mnist$test$x
 
 y_train <- mnist$train$y
 y_test <- mnist$test$y
+
+### 3. Creating mnist function
 
 ## Creating function 
 
